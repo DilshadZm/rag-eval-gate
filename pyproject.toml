@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-eval-gate"
+version = "0.1.0"
+description = "Zero-dependency CI/CD quality gate for Retrieval-Augmented Generation (RAG) pipelines"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Dilshad ZM", email = "dilshadz987@gmail.com"}
+]
+keywords = ["rag", "evaluation", "llm", "ci-cd", "retrieval", "quality-gate"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/DilshadZm/rag-eval-gate"
+Repository = "https://github.com/DilshadZm/rag-eval-gate"
+Issues = "https://github.com/DilshadZm/rag-eval-gate/issues"
+
+[project.scripts]
+rag-eval-gate = "rag_eval_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

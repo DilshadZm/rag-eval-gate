@@ -1,0 +1,10 @@
+{
+  "top_k": 5,
+  "min_pass_rate": 0.85,
+  "min_recall_at_k": 0.70,
+  "min_mrr": 0.50,
+  "min_faithfulness": 0.65,
+  "min_answer_relevance": 0.50,
+  "min_citation_accuracy": 0.80,
+  "max_p95_latency_ms": 2000
+}
